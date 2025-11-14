@@ -1,0 +1,1 @@
+C:\projects\MobileGaming\ArkanoidGame\Library\Bee\artifacts\Android\il2cppOutput\cpp
